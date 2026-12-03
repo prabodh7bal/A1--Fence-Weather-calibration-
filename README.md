@@ -24,7 +24,7 @@ trained machine learning model.
 
 \- \*\*Live Dashboard\*\*: https://prabodh7bal.github.io/A1--Fence-Weather-calibration-/
 
-\- \*\*Live Backend API\*\*: https://a1-fence-weather-calibration.onrender.com
+\- \*\*Live Backend API\*\*: https://a1-fence-weather-calibration-n8ou.onrender.com/
 
 \- \*\*Video Demo\*\*: \_(add link here)\_
 
