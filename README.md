@@ -230,29 +230,9 @@ browser — it will call the local backend by default.
 
 | `/model-info`  | GET    | Model type + feature importances                   |
 
-
-
 \---
-
-
-
-\## 👥 Team
-
-
-
-\- Prabodh Bal — KIIT University
-
-\- Pracheeta Parida — KIIT University
-
-
-
-\---
-
-
 
 \## 📈 Business Impact
-
-
 
 \- Fewer false alarms → fewer wasted patrol dispatches, less operator alert fatigue
 
